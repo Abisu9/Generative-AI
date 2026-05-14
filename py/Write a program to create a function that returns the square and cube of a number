@@ -1,0 +1,16 @@
+# Function to return square and cube of a number
+
+def square_cube(num):
+    square = num ** 2
+    cube = num ** 3
+    return square, cube
+
+# Taking input from user
+number = int(input("Enter a number: "))
+
+# Calling the function
+sq, cb = square_cube(number)
+
+# Displaying results
+print("Square:", sq)
+print("Cube:", cb)
